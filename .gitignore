@@ -1,0 +1,25 @@
+﻿# Dependencies
+node_modules/
+package-lock.json
+# Build outputs
+.next/
+out/
+# Development files
+*.ps1
+*.csv
+file_inventory.json
+# Environment
+.env
+.env.local
+.env.production
+# OS
+.DS_Store
+Thumbs.db
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs
+*.log
+npm-debug.log*
